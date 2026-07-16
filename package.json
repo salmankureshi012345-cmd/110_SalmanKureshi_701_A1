@@ -1,0 +1,21 @@
+{
+  "name": "110_salmankureshi_701_a1",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    
+  "start": "node server.js",
+  "test": "node q8/test.js",
+  "clean": "node q8/clean.js",
+  "build": "node q8/build.js",
+  "dev": "node q8/dev.js"
+
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
